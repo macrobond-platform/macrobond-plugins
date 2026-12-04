@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "macrobond-assist",
+  "displayName": "Macrobond Assist",
+  "version": "1.0.0",
+  "description": "Macrobond Assist connects Claude to 290M+ licensed macroeconomic time series, enabling trusted data discovery, retrieval and analysis directly from AI workflows.\n\nDescribe what you want to investigate in plain language. Macrobond Assist finds the relevant data, shows you where it comes from, and charts it so you can check it is the right data before you use it.\n\nPrivate by design.\nGrounded in trusted macro intelligence.\nReady for institutional AI deployments.",
+  "author": {
+    "name": "Macrobond Financial AB",
+    "email": "support@macrobond.com",
+    "url": "https://www.macrobond.com"
+  },
+  "homepage": "https://help.macrobond.com/tutorials-training/mb-assist-user-guides/assist-user-guide/",
+  "privacyPolicyUrl": "https://www.macrobond.com/privacy-policy",
+  "repository": "https://github.com/macrobond-platform/macrobond-plugins",
+  "license": "LicenseRef-Macrobond-Proprietary",
+  "keywords": [
+    "macrobond",
+    "macrobond-assist",
+    "economic-data",
+    "macroeconomics",
+    "financial-data",
+    "market-data",
+    "time-series",
+    "financial-services",
+    "developer-tools"
+  ]
+}
