@@ -1,0 +1,47 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+    "manifestVersion": "1.29",
+    "version": "1.0.0",
+    "id": "75996dd0-41ef-47e6-a406-0b39e3e8aac9",
+    "developer": {
+        "name": "Macrobond Financial AB",
+        "websiteUrl": "https://help.macrobond.com/tutorials-training/mb-assist-user-guides/assist-user-guide/",
+        "privacyUrl": "https://www.macrobond.com/privacy-policy",
+        "termsOfUseUrl": "https://help.macrobond.com/legal/agreements/master-subscription-license-agreement/"
+    },
+    "icons": {
+        "color": "logo.png",
+        "outline": "icon.png"
+    },
+    "name": {
+        "short": "Macrobond Assist",
+        "full": "Macrobond Assist"
+    },
+    "description": {
+        "short": "Spend your time on the analysis, not on finding the data",
+        "full": "Macrobond Assist connects Microsoft 365 Copilot to 290M+ licensed macroeconomic time series, enabling trusted data discovery, retrieval and analysis directly from AI workflows.\n\nDescribe what you want to investigate in plain language. Macrobond Assist finds the relevant data, shows you where it comes from, and charts it so you can check it is the right data before you use it.\n\nPrivate by design.\nGrounded in trusted macro intelligence.\nReady for institutional AI deployments."
+    },
+    "accentColor": "#0700FF",
+    "agentConnectors": [
+        {
+            "id": "macrobond-assist-mcp",
+            "displayName": "Macrobond Assist",
+            "description": "Use Macrobond Assist connector when the user needs to search, identify, retrieve, compare, chart, or tabulate macroeconomic and financial time series, metadata, release history, or economic indicators.",
+            "toolSource": {
+                "remoteMcpServer": {
+                    "mcpServerUrl": "https://suite.macrobond.com/assist/mcp",
+                    "authorization": {
+                        "type": "OAuthPluginVault",
+                        "referenceId": "YmVhOWNiM2EtYWU1OS00ZWE1LWEwZGUtYjMzNzFmZTQxZGQ0IyM1ZDZhNzg3NS00Zjg4LTQ0ODUtOTA1NC1jOWVkZWMyY2QzNDY="
+                    }
+                }
+            }
+        }
+    ],
+    "agentSkills": [
+        {
+            "folder": "skills/macrobond-assist"
+        }
+    ],
+    "supportsChannelFeatures": "tier1"
+}

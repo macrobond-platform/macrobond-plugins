@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "macrobond-assist-mcp": {
+      "type": "http",
+      "url": "https://suite.macrobond.com/assist/mcp",
+      "auth": {
+        "CLIENT_ID": "macrobond_mcp_search_retrieval",
+        "scopes": [
+          "openid",
+          "offline_access",
+          "macrobond_web_api.search_retrieval_mcp",
+          "macrobond_web_api.read_mb",
+          "macrobond_web_api.search_mb",
+          "macrobond_web_api.read_usage"
+        ]
+      }
+    }
+  }
+}

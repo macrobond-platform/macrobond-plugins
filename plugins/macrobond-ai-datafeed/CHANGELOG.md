@@ -1,6 +1,14 @@
 # Changelog
 
-## Unreleased
+## 1.1.5 - 2026-11-30
+
+- Renamed the plugin Macrobond AI Data Feed, to tell it apart from Macrobond
+  Assist. Installed plugins keep updating.
+- The MCP server is now called `macrobond-ai-datafeed-mcp`. Your client may ask
+  you to sign in again.
+- The Microsoft 365 Copilot agent now works the same way as the other clients.
+
+## 1.1.4 - 2026-10-23
 
 - Removed the Gemini CLI package. Google retired Gemini CLI for personal
   accounts on 18 June 2026.
