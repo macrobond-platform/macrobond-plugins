@@ -25,7 +25,7 @@
     "agentConnectors": [
         {
             "id": "macrobond-assist-mcp",
-            "displayName": "Macrobond Assist",
+            "displayName": "Macrobond Assist Connector",
             "description": "Use Macrobond Assist connector when the user needs to search, identify, retrieve, compare, chart, or tabulate macroeconomic and financial time series, metadata, release history, or economic indicators.",
             "toolSource": {
                 "remoteMcpServer": {
