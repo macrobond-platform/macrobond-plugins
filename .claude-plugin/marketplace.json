@@ -14,10 +14,6 @@
     {
       "name": "macrobond-assist",
       "source": "./plugins/macrobond-assist/packages/claude"
-    },
-    {
-      "name": "macrobond-datafeed",
-      "source": "./plugins/macrobond-datafeed/packages/claude"
     }
   ]
 }

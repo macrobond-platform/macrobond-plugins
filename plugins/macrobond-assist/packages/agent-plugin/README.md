@@ -8,16 +8,15 @@ Assist MCP service.
 
 ## Requirements
 
-- A Macrobond account and an active Macrobond Assist license
+- An active Macrobond AI Data Feed subscription or Macrobond Assist license, and a Macrobond account
 - A compatible Agent Plugins client
 
 ## Install
 
 ### VS Code
 
-Turn on the `chat.plugins.enabled` setting. Then run **Chat: Install Plugin from Source**
-and select this directory. For a local checkout, you can also add its absolute path to
-`chat.pluginLocations`.
+Run **Chat: Install Plugin From Source** and select this directory. For a local
+checkout, you can also add its absolute path to `chat.pluginLocations`.
 
 ### Cursor
 
