@@ -3,33 +3,30 @@
 Bring trusted economic and financial time-series data from Macrobond into your AI
 assistant or coding environment.
 
-This repository holds two plugins. Each connects supported clients to a hosted
-Macrobond MCP service and includes a skill that teaches the assistant how to
-search for series, explain selections, and retrieve data safely.
+This repository holds three plugins. Each one is installed, versioned and released on
+its own. Choose a plugin, then follow the install guide for your client.
 
-| Plugin | Install name | MCP service |
+| Plugin | What it does | What you need |
 | --- | --- | --- |
-| **Macrobond AI Data Feed** | `macrobond` | `https://platform.macrobond.com/mcp` |
-| **Macrobond Assist** | `macrobond-assist` | `https://suite.macrobond.com/assist/mcp` |
+| [**Macrobond Assist**](#macrobond-assist) | Searches and retrieves Macrobond time series in your assistant. | A Macrobond account and an active Macrobond Assist license. |
+| [**Macrobond Data Feed**](#macrobond-data-feed) | Writes and runs Python code that gets Macrobond data with the public [`macrobond-data-api`](https://pypi.org/project/macrobond-data-api/) package. | Python 3.10 or later, a Macrobond account with API credentials, and an active Macrobond Data Feed license. |
+| [**Macrobond AI Data Feed**](#macrobond-ai-data-feed) | Searches and retrieves Macrobond time series in your assistant. | A Macrobond account and an active Macrobond AI Data Feed subscription. |
 
-## Choose your client
+## Macrobond Assist
 
-| Client | Macrobond AI Data Feed | Macrobond Assist |
-| --- | --- | --- |
-| VS Code | [`plugins/macrobond-ai-datafeed/packages/agent-plugin`](plugins/macrobond-ai-datafeed/packages/agent-plugin) | [`plugins/macrobond-assist/packages/agent-plugin`](plugins/macrobond-assist/packages/agent-plugin) |
-| Cursor | [`plugins/macrobond-ai-datafeed/packages/cursor`](plugins/macrobond-ai-datafeed/packages/cursor) | [`plugins/macrobond-assist/packages/cursor`](plugins/macrobond-assist/packages/cursor) |
-| GitHub Copilot CLI | [`plugins/macrobond-ai-datafeed/packages/copilot`](plugins/macrobond-ai-datafeed/packages/copilot) | [`plugins/macrobond-assist/packages/copilot`](plugins/macrobond-assist/packages/copilot) |
-| Claude Code, Claude chat, and Cowork | [`plugins/macrobond-ai-datafeed/packages/claude`](plugins/macrobond-ai-datafeed/packages/claude) | [`plugins/macrobond-assist/packages/claude`](plugins/macrobond-assist/packages/claude) |
-| ChatGPT and Codex | [`plugins/macrobond-ai-datafeed/packages/codex`](plugins/macrobond-ai-datafeed/packages/codex) | [`plugins/macrobond-assist/packages/codex`](plugins/macrobond-assist/packages/codex) |
-| Microsoft 365 Copilot | [`plugins/macrobond-ai-datafeed/packages/m365`](plugins/macrobond-ai-datafeed/packages/m365) | [`plugins/macrobond-assist/packages/m365`](plugins/macrobond-assist/packages/m365) |
+The plugin connects your client to the hosted Macrobond Assist MCP service at
+`https://suite.macrobond.com/assist/mcp` and includes a skill that teaches the assistant
+how to search for series, explain selections, and retrieve data safely. When prompted,
+sign in with your Macrobond account. Its install name is `macrobond-assist`.
 
-## What you can do
+Install guides:
 
-- Find economic and financial indicators using natural language.
-- Retrieve time series with their metadata and source information.
-- Compare indicators across countries, concepts, and time periods.
-- Create clear charts and tables for research and analysis.
-- Explore data revisions and historical releases.
+- [VS Code](plugins/macrobond-assist/packages/agent-plugin)
+- [Cursor](plugins/macrobond-assist/packages/cursor)
+- [GitHub Copilot CLI](plugins/macrobond-assist/packages/copilot)
+- [Claude Code, Claude chat, and Cowork](plugins/macrobond-assist/packages/claude)
+- [ChatGPT and Codex](plugins/macrobond-assist/packages/codex)
+- [Microsoft 365 Copilot](plugins/macrobond-assist/packages/m365)
 
 For example:
 
@@ -37,47 +34,44 @@ For example:
 - *"Compare US and euro area core inflation over the last ten years."*
 - *"Show me a table of German unemployment, monthly, since 2020."*
 
-## What you need
+## Macrobond Data Feed
 
-You need an active Macrobond AI Data Feed subscription or Macrobond Assist
-license, a Macrobond account, and a supported client. When prompted, sign in with your Macrobond account.
+The plugin holds only a skill and connects to no MCP service: the code it writes runs on
+your machine and signs in with your own Macrobond API account. Its install name is
+`macrobond-datafeed`.
 
-## Repository contents
+Install guides:
 
-- [`plugins/`](plugins) contains one folder per plugin: a package for each
-  supported client in `packages/`, the plugin's `CHANGELOG.md`, and any screenshots
-  and diagrams of its own in `docs/`.
-- `.agents/`, `.claude-plugin/`, `.cursor-plugin/`, and `.github/plugin/` contain the
-  marketplace definitions used by their respective clients. Each lists both plugins.
-- `.github/release/` contains the script that creates the GitHub releases.
-- [`LICENCE`](LICENCE) contains the package licence.
+- [VS Code](plugins/macrobond-datafeed/packages/agent-plugin)
+- [Cursor](plugins/macrobond-datafeed/packages/cursor)
+- [GitHub Copilot CLI](plugins/macrobond-datafeed/packages/copilot)
+- [Claude Code, Claude chat, and Cowork](plugins/macrobond-datafeed/packages/claude)
+- [ChatGPT and Codex](plugins/macrobond-datafeed/packages/codex)
 
-## Releasing a plugin
+For example:
 
-Each plugin has its own version and is released on its own. Changes go under
-`## Unreleased` in the plugin's `CHANGELOG.md`. The changelog ships with the
-plugin and becomes its release notes, so write each entry as what changes for
-users, and leave out repository, build and protocol changes.
+- *"Write a Python script that downloads US and euro area CPI from Macrobond into pandas."*
+- *"Write Python that charts Swedish GDP growth since 2000 with Macrobond data."*
+- *"Write a script that keeps a list of Macrobond series up to date every night."*
 
-To release a plugin, run
-`pnpm release <plugin> <version>`, for example `pnpm release macrobond-assist 1.1.0`.
-It turns that section into the version's and sets the version in each of the
-plugin's manifests. Merge the change to `main`.
+## Macrobond AI Data Feed
 
-Then run the plugin CD workflow on `main` with the target and the plugins to release,
-staging first:
+The plugin connects your client to the hosted Macrobond AI Data Feed MCP service at
+`https://platform.macrobond.com/mcp` and includes a skill that teaches the assistant how
+to search for series, explain selections, and retrieve data safely. When prompted, sign
+in with your Macrobond account. Its install name is `macrobond`.
 
-```sh
-gh workflow run plugin-cd.yml -f target=staging -f plugins=macrobond-assist
-```
+Install guides:
 
-The workflow opens a pull request in the plugin repository. Merging it creates a
-`<plugin>-v<version>` release for each plugin with a new version. Production takes
-only versions that staging has released. A plugin's README, changelog and
-screenshots can change without a new version, and a run that names no plugins
-publishes only the shared files: the marketplaces, the README and the docs.
+- [VS Code](plugins/macrobond-ai-datafeed/packages/agent-plugin)
+- [Cursor](plugins/macrobond-ai-datafeed/packages/cursor)
+- [GitHub Copilot CLI](plugins/macrobond-ai-datafeed/packages/copilot)
+- [Claude Code, Claude chat, and Cowork](plugins/macrobond-ai-datafeed/packages/claude)
+- [ChatGPT and Codex](plugins/macrobond-ai-datafeed/packages/codex)
+- [Microsoft 365 Copilot](plugins/macrobond-ai-datafeed/packages/m365)
 
-In the source repository, each plugin keeps its skill, changelog and icons at the
-root of its folder. Run `pnpm sync` to copy them into the packages, and `pnpm test`
-to check that the packages agree with each other, build the staging and production
-trees, and validate all three against their schemas.
+For example:
+
+- *"Give me a chart of Sweden GDP."*
+- *"Compare US and euro area core inflation over the last ten years."*
+- *"Show me a table of German unemployment, monthly, since 2020."*
