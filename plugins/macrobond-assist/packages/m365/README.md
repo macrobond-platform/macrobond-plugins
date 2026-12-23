@@ -8,7 +8,7 @@ leaving the conversation.
 
 - A [Microsoft 365 Copilot license](https://learn.microsoft.com/microsoft-365-copilot/extensibility/prerequisites#prerequisites)
 - Permission to upload custom apps in your Microsoft 365 tenant
-- A Macrobond account and an active Macrobond Assist license
+- An active Macrobond AI Data Feed subscription or Macrobond Assist license, and a Macrobond account
 
 Your Teams administrator controls whether custom apps can be uploaded and who can
 install them.
@@ -18,7 +18,7 @@ install them.
 ### 1. Download the app package
 
 Download the
-[Macrobond Assist 1.0.3 app package](https://github.com/macrobond-platform/macrobond-plugins/releases/download/macrobond-assist-v1.0.3/Macrobond-Assist-M365-Copilot-Agent-V1.0.3.zip).
+[Macrobond Assist 1.0.0 app package](https://github.com/macrobond-platform/macrobond-plugins/releases/download/macrobond-assist-v1.0.0/Macrobond-Assist-M365-Copilot-Agent-V1.0.0.zip).
 Do not unzip it; Microsoft expects the ZIP as downloaded.
 
 To install a specific version or roll back, choose a versioned package from the
